@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>To Do List App</h1>
+    </header>
+
+    <section class="profile-box">
+      <div class="profile-form">
+        <input id="nameInput" placeholder="Nama" />
+        <input id="jobInput" placeholder="Jabatan" />
+        <button id="saveProfile">Save</button>
+      </div>
+
+      <div class="profile-actions">
+        <select id="profileSelect">
+          <option value="">Pilih Profile</option>
+        </select>
+        <button id="deleteProfile">Delete</button>
+      </div>
+
+      <div class="profile-preview">
+        <strong id="profileName">Nama User</strong>
+        <span id="profileJob">Jabatan</span>
+      </div>
+    </section>
+
+    <section class="input-area">
+      <textarea id="taskInput" placeholder="Tulis tugas..."></textarea>
+
+      <div class="task-options">
+        <select id="priority">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+
+        <input type="date" id="dueDate" />
+        <button id="addTask">Submit</button>
+      </div>
+    </section>
+
+    <section class="list-container">
+      <div class="section-header">
+        <h3>To Do</h3>
+        <button id="clearTodo">Hapus Semua</button>
+      </div>
+
+      <table id="todoTable">
+        <thead>
+          <tr>
+            <th>✔</th>
+            <th>Tugas</th>
+            <th>Prioritas</th>
+            <th>Deadline</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="list-container">
+      <div class="section-header">
+        <h3>Done</h3>
+        <button id="clearDone">Hapus Semua</button>
+      </div>
+      <ul id="doneList"></ul>
+    </section>
+
+    <section class="list-container">
+      <h3>Overdue</h3>
+      <table id="overdueTable">
+        <thead>
+          <tr>
+            <th>Tugas</th>
+            <th>Prioritas</th>
+            <th>Deadline</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

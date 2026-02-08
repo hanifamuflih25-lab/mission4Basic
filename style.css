@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+}
+
+.profile-box,
+.input-area,
+.list-container {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+/* PROFILE */
+.profile-form {
+  display: flex;
+  gap: 10px;
+}
+
+.profile-form input {
+  flex: 1; 
+  padding : 6px;
+}
+
+.profile-form button {
+  width: 80px;
+  padding : 6px;
+}
+
+.profile-preview {
+  margin-top: 8px;
+  font-size: 14px;
+} 
+
+.profile-actions {
+  margin-top: 10px;
+  gap: 10px; 
+  display: flex;
+}
+
+/* TASK INPUT */
+.task-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+textarea {
+  width: 100%;
+  height: 60px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+button {
+  cursor: pointer;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.high { background: #b00000; }
+.medium { background: #ff6b6b; }
+.low { background: #ffe066; }
+
+.done-dot {
+  background: #8ce99a;
+}
+
+/* DONE */
+#doneList li {
+  margin-bottom: 6px;
+}
+#doneList .task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} 
+#doneList {
+  list-style-type: none;
+  padding: 0;
+}
+
+.task-item button {
+  margin-left: 10px;
+} 
+
+#clearTodo, #clearDone  {
+  padding: 4px 8px; 
+  justify-content: center;
+  align-items: center;
+}
